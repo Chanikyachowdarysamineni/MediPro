@@ -1,0 +1,91 @@
+# =============================================================================
+# MedicalSolve Root .gitignore (Security, Privacy/PHI, Build & Artifact Hygiene)
+# =============================================================================
+
+# --- 1. Secrets, Credentials & Environment Files ---
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+*.jks
+*.keystore
+*secret*.json
+*secrets*.json
+*credential*.json
+*credentials*.json
+service-account*.json
+.supabase/
+
+# --- 2. Clinical Databases, Patient Uploads, PHI & Runtime Logs ---
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+data/*.db
+backend/data/uploads/
+uploads/
+logs/
+*.log
+
+# --- 3. Python Bytecode, Virtual Environments & Test/Tool Caches ---
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+**/.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+ENV/
+
+# --- 4. Node.js, Next.js Build Artifacts & TypeScript ---
+node_modules/
+**/node_modules/
+.next/
+**/.next/
+out/
+build/
+dist/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- 5. Large ML Model Weights & Backup Checkpoints (keep *.json metadata) ---
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.onnx
+*.ckpt
+*.h5
+backend/models/checkpoints/*backup*/
+
+# --- 6. OS, Editor & Temporary Files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+*.bak

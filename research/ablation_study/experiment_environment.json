@@ -1,0 +1,31 @@
+{
+  "timestamp_utc": "2026-12-02T10:58:04.178572+00:00",
+  "random_seed": 42,
+  "python_version": "3.12.10",
+  "os": "Windows 11 (AMD64)",
+  "cpu_processor": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",
+  "cuda_available": false,
+  "device_used": "cpu",
+  "packages": {
+    "torch": "2.9.1+cpu",
+    "transformers": "5.2.0",
+    "sentence_transformers": "6.2.0",
+    "spacy": "3.8.14",
+    "pandas": "2.2.3",
+    "numpy": "2.2.3",
+    "scipy": "1.16.3",
+    "pymupdf": "2.0",
+    "rouge_score": "installed",
+    "nltk": "3.9.3"
+  },
+  "embedding_backend": {
+    "backend_mode": "sentence_transformer_online",
+    "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+    "dimension": 384,
+    "device": "cpu",
+    "is_fallback": false
+  },
+  "knowledge_base_entries_loaded": 1742,
+  "live_simplification_engine": "Rule+KB Hybrid RAG (SimplificationService) \u2014 T5 InferencePipeline is disconnected from live API",
+  "live_ner_engine": "Rule+Lexicon+Vocab+spaCy (TerminologyService) \u2014 BiLSTM BiomedicalTokenClassifier is disconnected from live API"
+}

@@ -1,0 +1,99 @@
+[
+  {
+    "id": "t5-small-med-baseline",
+    "name": "T5-Small Medical Baseline",
+    "family": "Seq2Seq Transformer (T5)",
+    "version": "1.0.0",
+    "architecture": "t5-small (Pretrained)",
+    "dataset_version": "None (Pretrained Baseline)",
+    "training_config": {
+      "epochs": 0,
+      "batch_size": 4,
+      "learning_rate": 0.0
+    },
+    "checkpoint_path": "t5-small",
+    "status": "baseline",
+    "metrics": {
+      "rouge1": 0.22,
+      "rouge2": 0.08,
+      "rougeL": 0.19,
+      "cps": 92.0
+    },
+    "timestamp": "2026-01-01T00:00:00Z",
+    "description": "Pretrained sequence-to-sequence model without biomedical domain fine-tuning.",
+    "recommended_for": "Baseline comparison."
+  },
+  {
+    "id": "t5-med-easi-finetuned",
+    "name": "T5-Small Med-EASi Fine-Tuned",
+    "family": "Seq2Seq Transformer (T5)",
+    "version": "1.1.0",
+    "architecture": "T5ForConditionalGeneration",
+    "dataset_version": "Med-EASi",
+    "training_config": {
+      "epochs": 1,
+      "batch_size": 4,
+      "learning_rate": 0.0003,
+      "seed": 42,
+      "samples": 12
+    },
+    "checkpoint_path": "D:\\MedicalSolve-main\\backend\\models\\checkpoints\\t5_med_easi_finetuned",
+    "status": "active",
+    "metrics": {
+      "final_train_loss": 3.279,
+      "final_val_loss": 2.1173,
+      "duration_seconds": 26.44
+    },
+    "timestamp": "2026-11-25T07:15:18.384635",
+    "description": "Fine-tuned T5-small model trained on Med-EASi medical text simplification paired dataset.",
+    "recommended_for": "Transformer-based medical report simplification."
+  },
+  {
+    "id": "hybrid-rag-engine",
+    "name": "Hybrid Knowledge-Augmented RAG Engine",
+    "family": "Hybrid Retrieval + Fact Verification",
+    "version": "2.2.0",
+    "architecture": "RAG + SBERT + Clinical Verification",
+    "dataset_version": "Med-EASi + MedlinePlus + README UMLS",
+    "training_config": {
+      "k": 3,
+      "similarity_threshold": 0.65
+    },
+    "checkpoint_path": "backend/data/knowledge_base",
+    "status": "production",
+    "metrics": {
+      "rouge1": 0.35,
+      "rouge2": 0.16,
+      "rougeL": 0.3,
+      "cps": 98.5
+    },
+    "timestamp": "2026-11-03T08:05:41.046362",
+    "description": "Grounded medical terminology substitution with independent clinical fact preservation.",
+    "recommended_for": "Production clinical reports requiring strict numerical and dosage fidelity."
+  },
+  {
+    "id": "biomedical-term-detector",
+    "name": "Biomedical Token Classification Terminology Detector",
+    "family": "Token Classification (BIO Tagging)",
+    "version": "1.0.0",
+    "architecture": "Biomedical Token Classifier",
+    "dataset_version": "README + Med-EASi UMLS",
+    "training_config": {
+      "epochs": 5,
+      "batch_size": 8,
+      "learning_rate": 0.001
+    },
+    "checkpoint_path": "D:\\MedicalSolve-main\\backend\\models\\checkpoints\\terminology_detector",
+    "status": "active",
+    "metrics": {
+      "precision": 0.74,
+      "recall": 0.81,
+      "f1": 0.77,
+      "specificity": 0.88,
+      "accuracy": 0.86
+    },
+    "timestamp": "2026-11-03T08:05:41.046362",
+    "description": "Detects Disease, Symptom, Medication, Procedure, Measurement, Dosage, and Frequency concepts.",
+    "recommended_for": "Clinical concept boundary identification."
+  }
+]

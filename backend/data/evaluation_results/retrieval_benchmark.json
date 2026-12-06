@@ -1,0 +1,9 @@
+{
+  "queries_evaluated": 25,
+  "precision_at_1": 0.0,
+  "precision_at_3": 0.36,
+  "mean_reciprocal_rank_mrr": 0.18,
+  "mean_retrieval_confidence": 0.2075,
+  "provenance_grounding_rate": 100.0,
+  "hallucination_rate": 0.0
+}

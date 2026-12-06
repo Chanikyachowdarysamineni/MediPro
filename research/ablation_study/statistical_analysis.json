@@ -1,0 +1,375 @@
+{
+  "bootstrap_resamples": 1000,
+  "random_seed": 42,
+  "med_easi_aggregate_metrics": {
+    "full_pipeline_live": {
+      "n": 300,
+      "rouge1_mean": 0.4788,
+      "rouge2_mean": 0.3166,
+      "rougeL_mean": 0.4322,
+      "sari_mean": 21.08,
+      "bleu_mean": 0.2263,
+      "fre_mean": 31.35,
+      "fkgl_mean": 16.23,
+      "delta_fre_mean": -1.31,
+      "cps_mean": 99.7,
+      "cps_std": 2.88,
+      "critical_discrepancy_count": 1,
+      "critical_discrepancy_rate_pct": 0.33,
+      "mean_latency_ms": 505.31
+    },
+    "grade5_adaptive": {
+      "n": 300,
+      "rouge1_mean": 0.4537,
+      "rouge2_mean": 0.2959,
+      "rougeL_mean": 0.4072,
+      "sari_mean": 22.01,
+      "bleu_mean": 0.2113,
+      "fre_mean": 30.98,
+      "fkgl_mean": 17.5,
+      "delta_fre_mean": -1.67,
+      "cps_mean": 99.26,
+      "cps_std": 4.1,
+      "critical_discrepancy_count": 2,
+      "critical_discrepancy_rate_pct": 0.67,
+      "mean_latency_ms": 531.62
+    },
+    "grade8_adaptive": {
+      "n": 300,
+      "rouge1_mean": 0.4788,
+      "rouge2_mean": 0.3166,
+      "rougeL_mean": 0.4322,
+      "sari_mean": 21.08,
+      "bleu_mean": 0.2263,
+      "fre_mean": 31.35,
+      "fkgl_mean": 16.23,
+      "delta_fre_mean": -1.31,
+      "cps_mean": 99.7,
+      "cps_std": 2.88,
+      "critical_discrepancy_count": 1,
+      "critical_discrepancy_rate_pct": 0.33,
+      "mean_latency_ms": 0.01
+    },
+    "original_expert": {
+      "n": 300,
+      "rouge1_mean": 0.5259,
+      "rouge2_mean": 0.361,
+      "rougeL_mean": 0.483,
+      "sari_mean": 15.54,
+      "bleu_mean": 0.276,
+      "fre_mean": 32.65,
+      "fkgl_mean": 14.17,
+      "delta_fre_mean": 0.0,
+      "cps_mean": 100.0,
+      "cps_std": 0.0,
+      "critical_discrepancy_count": 0,
+      "critical_discrepancy_rate_pct": 0.0,
+      "mean_latency_ms": 0.0
+    },
+    "pass1_no_critic": {
+      "n": 300,
+      "rouge1_mean": 0.4789,
+      "rouge2_mean": 0.3166,
+      "rougeL_mean": 0.4323,
+      "sari_mean": 21.03,
+      "bleu_mean": 0.2263,
+      "fre_mean": 31.32,
+      "fkgl_mean": 16.24,
+      "delta_fre_mean": -1.33,
+      "cps_mean": 99.7,
+      "cps_std": 2.88,
+      "critical_discrepancy_count": 1,
+      "critical_discrepancy_rate_pct": 0.33,
+      "mean_latency_ms": 394.65
+    }
+  },
+  "paired_statistical_comparisons": [
+    {
+      "comparison": "full_pipeline_live_vs_original_expert",
+      "metric": "sari",
+      "n_paired": 300,
+      "mean_a": 21.0833,
+      "std_a": 12.5848,
+      "mean_b": 15.5362,
+      "std_b": 13.6509,
+      "absolute_diff": 5.5471,
+      "relative_diff_pct": 35.7,
+      "bootstrap_95_ci": [
+        4.5718,
+        6.4864
+      ],
+      "wilcoxon_p_raw": 0.0,
+      "wilcoxon_p_holm_bonferroni": 0.0,
+      "significant_at_alpha_0_05": true
+    },
+    {
+      "comparison": "full_pipeline_live_vs_original_expert",
+      "metric": "rougeL",
+      "n_paired": 300,
+      "mean_a": 0.4322,
+      "std_a": 0.2907,
+      "mean_b": 0.483,
+      "std_b": 0.3074,
+      "absolute_diff": -0.0508,
+      "relative_diff_pct": -10.52,
+      "bootstrap_95_ci": [
+        -0.0618,
+        -0.0407
+      ],
+      "wilcoxon_p_raw": 0.0,
+      "wilcoxon_p_holm_bonferroni": 0.0,
+      "significant_at_alpha_0_05": true
+    },
+    {
+      "comparison": "full_pipeline_live_vs_original_expert",
+      "metric": "fre",
+      "n_paired": 300,
+      "mean_a": 31.3484,
+      "std_a": 22.4049,
+      "mean_b": 32.6539,
+      "std_b": 24.1553,
+      "absolute_diff": -1.3055,
+      "relative_diff_pct": -4.0,
+      "bootstrap_95_ci": [
+        -2.6129,
+        0.0689
+      ],
+      "wilcoxon_p_raw": 0.108342,
+      "wilcoxon_p_holm_bonferroni": 0.54171,
+      "significant_at_alpha_0_05": false
+    },
+    {
+      "comparison": "full_pipeline_live_vs_original_expert",
+      "metric": "cps",
+      "n_paired": 300,
+      "mean_a": 99.6997,
+      "std_a": 2.8837,
+      "mean_b": 100.0,
+      "std_b": 0.0,
+      "absolute_diff": -0.3003,
+      "relative_diff_pct": -0.3,
+      "bootstrap_95_ci": [
+        -0.6815,
+        -0.0348
+      ],
+      "wilcoxon_p_raw": 0.043114,
+      "wilcoxon_p_holm_bonferroni": 0.258687,
+      "significant_at_alpha_0_05": false
+    },
+    {
+      "comparison": "grade5_adaptive_vs_grade8_adaptive",
+      "metric": "sari",
+      "n_paired": 300,
+      "mean_a": 22.0074,
+      "std_a": 12.5947,
+      "mean_b": 21.0833,
+      "std_b": 12.5848,
+      "absolute_diff": 0.924,
+      "relative_diff_pct": 4.38,
+      "bootstrap_95_ci": [
+        0.5259,
+        1.328
+      ],
+      "wilcoxon_p_raw": 8e-06,
+      "wilcoxon_p_holm_bonferroni": 7.3e-05,
+      "significant_at_alpha_0_05": true
+    },
+    {
+      "comparison": "grade5_adaptive_vs_grade8_adaptive",
+      "metric": "rougeL",
+      "n_paired": 300,
+      "mean_a": 0.4072,
+      "std_a": 0.2883,
+      "mean_b": 0.4322,
+      "std_b": 0.2907,
+      "absolute_diff": -0.0251,
+      "relative_diff_pct": -5.81,
+      "bootstrap_95_ci": [
+        -0.0339,
+        -0.0181
+      ],
+      "wilcoxon_p_raw": 0.0,
+      "wilcoxon_p_holm_bonferroni": 0.0,
+      "significant_at_alpha_0_05": true
+    },
+    {
+      "comparison": "grade5_adaptive_vs_grade8_adaptive",
+      "metric": "fre",
+      "n_paired": 300,
+      "mean_a": 30.9834,
+      "std_a": 22.9917,
+      "mean_b": 31.3484,
+      "std_b": 22.4049,
+      "absolute_diff": -0.365,
+      "relative_diff_pct": -1.16,
+      "bootstrap_95_ci": [
+        -1.3659,
+        0.6281
+      ],
+      "wilcoxon_p_raw": 0.333959,
+      "wilcoxon_p_holm_bonferroni": 1.0,
+      "significant_at_alpha_0_05": false
+    },
+    {
+      "comparison": "grade5_adaptive_vs_grade8_adaptive",
+      "metric": "cps",
+      "n_paired": 300,
+      "mean_a": 99.2553,
+      "std_a": 4.0987,
+      "mean_b": 99.6997,
+      "std_b": 2.8837,
+      "absolute_diff": -0.4444,
+      "relative_diff_pct": -0.45,
+      "bootstrap_95_ci": [
+        -0.8452,
+        -0.1591
+      ],
+      "wilcoxon_p_raw": 1.8e-05,
+      "wilcoxon_p_holm_bonferroni": 0.000145,
+      "significant_at_alpha_0_05": true
+    },
+    {
+      "comparison": "full_pipeline_live_vs_pass1_no_critic",
+      "metric": "sari",
+      "n_paired": 300,
+      "mean_a": 21.0833,
+      "std_a": 12.5848,
+      "mean_b": 21.0327,
+      "std_b": 12.6112,
+      "absolute_diff": 0.0506,
+      "relative_diff_pct": 0.24,
+      "bootstrap_95_ci": [
+        0.0197,
+        0.0872
+      ],
+      "wilcoxon_p_raw": 0.004439,
+      "wilcoxon_p_holm_bonferroni": 0.031074,
+      "significant_at_alpha_0_05": true
+    },
+    {
+      "comparison": "full_pipeline_live_vs_pass1_no_critic",
+      "metric": "rougeL",
+      "n_paired": 300,
+      "mean_a": 0.4322,
+      "std_a": 0.2907,
+      "mean_b": 0.4323,
+      "std_b": 0.2906,
+      "absolute_diff": -0.0001,
+      "relative_diff_pct": -0.02,
+      "bootstrap_95_ci": [
+        -0.0005,
+        0.0002
+      ],
+      "wilcoxon_p_raw": 0.68583,
+      "wilcoxon_p_holm_bonferroni": 1.0,
+      "significant_at_alpha_0_05": false
+    },
+    {
+      "comparison": "full_pipeline_live_vs_pass1_no_critic",
+      "metric": "fre",
+      "n_paired": 300,
+      "mean_a": 31.3484,
+      "std_a": 22.4049,
+      "mean_b": 31.3241,
+      "std_b": 22.4234,
+      "absolute_diff": 0.0243,
+      "relative_diff_pct": 0.08,
+      "bootstrap_95_ci": [
+        0.0,
+        0.0728
+      ],
+      "wilcoxon_p_raw": 0.317311,
+      "wilcoxon_p_holm_bonferroni": 1.0,
+      "significant_at_alpha_0_05": false
+    },
+    {
+      "comparison": "full_pipeline_live_vs_pass1_no_critic",
+      "metric": "cps",
+      "n_paired": 300,
+      "mean_a": 99.6997,
+      "std_a": 2.8837,
+      "mean_b": 99.6997,
+      "std_b": 2.8837,
+      "absolute_diff": 0.0,
+      "relative_diff_pct": 0.0,
+      "bootstrap_95_ci": [
+        0.0,
+        0.0
+      ],
+      "wilcoxon_p_raw": 1.0,
+      "wilcoxon_p_holm_bonferroni": 1.0,
+      "significant_at_alpha_0_05": false
+    }
+  ],
+  "small_stress_sets_note": "Descriptive counts and means reported only; inferential p-values intentionally omitted for n <= 20 synthetic stress tests.",
+  "two_pass_stress_summary": {
+    "preliminary_4_case_stress": {
+      "n": 4,
+      "cps_before_mean": 28.2,
+      "cps_after_mean": 99.89,
+      "crit_rate_before_pct": 100.0,
+      "crit_rate_after_pct": 0.0,
+      "detection_precision": 0.7143,
+      "detection_recall": 0.9091,
+      "repair_activated_count": 4,
+      "independent_verification_passed_count": 4,
+      "repair_success_rate_pct": 100.0,
+      "unresolved_discrepancy_rate_pct": 0.0
+    },
+    "synthetic_expanded_stress": {
+      "n": 16,
+      "cps_before_mean": 47.06,
+      "cps_after_mean": 75.25,
+      "crit_rate_before_pct": 100.0,
+      "crit_rate_after_pct": 43.8,
+      "detection_precision": 0.8421,
+      "detection_recall": 1.0,
+      "repair_activated_count": 10,
+      "independent_verification_passed_count": 9,
+      "repair_success_rate_pct": 56.2,
+      "unresolved_discrepancy_rate_pct": 43.8
+    }
+  },
+  "embedding_comparison": {
+    "pretrained_local_model": {
+      "backend_mode": "sentence_transformer_online",
+      "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+      "dimension": 384,
+      "device": "cpu",
+      "is_fallback": false
+    },
+    "offline_bow_fallback": {
+      "backend_mode": "offline_fallback",
+      "model_name": "deterministic_bow_hash_384",
+      "dimension": 384,
+      "device": "cpu",
+      "is_fallback": true
+    },
+    "paired_similarity_comparison": [
+      {
+        "text_a": "Myocardial infarction",
+        "text_b": "Heart attack",
+        "pretrained_minilm_cosine": 0.5936,
+        "bow_fallback_cosine": 0.0
+      },
+      {
+        "text_a": "Patient has severe hypertension and dyspnea.",
+        "text_b": "Patient has high blood pressure and shortness of breath.",
+        "pretrained_minilm_cosine": 0.7215,
+        "bow_fallback_cosine": 0.4082
+      },
+      {
+        "text_a": "Administer metformin 500 mg twice daily.",
+        "text_b": "Take metformin 500 mg two times a day.",
+        "pretrained_minilm_cosine": 0.8927,
+        "bow_fallback_cosine": 0.433
+      },
+      {
+        "text_a": "Patient has acute pneumonia.",
+        "text_b": "Sunny weather forecast tomorrow.",
+        "pretrained_minilm_cosine": 0.0291,
+        "bow_fallback_cosine": 0.0
+      }
+    ]
+  }
+}

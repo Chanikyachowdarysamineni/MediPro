@@ -1,0 +1,8 @@
+case_id,case_type,expected_value,predicted_value,expected_status,predicted_status,classification_correct,internal_fhir_r4_valid,fhir_observation_count
+LAB-01,below_range,55,55,LOW,LOW,True,True,1
+LAB-02,within_range,139,139,NORMAL,NORMAL,True,True,1
+LAB-03,above_range,5.8,5.8,HIGH,HIGH,True,True,1
+LAB-04,missing_reference_range,42,42,UNKNOWN,UNKNOWN,True,True,1
+LAB-05,missing_patient_value,NONE,,MISSING_VALUE,MISSING_VALUE,True,True,0
+LAB-06,different_units_bound,38,38,LOW,LOW,True,True,1
+LAB-07,multi_panel_doc,14.8|12.4|3.1,14.8|12.4|3.1,HIGH|NORMAL|LOW,HIGH|NORMAL|LOW,True,True,3

@@ -1,0 +1,4 @@
+sample_id,dataset_source,input_text,acronym,qualitative_expected_behavior,predicted_expansion,returned_heuristic_confidence,requires_clarification,casi_quantitative_benchmark_status
+QUAL-01,qualitative_demo_only,Neurology MRI confirms brain demyelinating lesions from MS relapse.,MS,multiple sclerosis (neurology context),multiple sclerosis (a chronic neurological condition),0.99,False,PENDING_EXTERNAL_CASI_DATASET
+QUAL-02,qualitative_demo_only,Cardiology echo shows diastolic murmur at mitral valve from MS.,MS,mitral stenosis (cardiology context),mitral stenosis (narrowing of the heart's mitral valve),0.99,False,PENDING_EXTERNAL_CASI_DATASET
+QUAL-03,qualitative_demo_only,History of MS.,MS,ABSTAIN (insufficient context),MS [clarification needed],0.0,True,PENDING_EXTERNAL_CASI_DATASET

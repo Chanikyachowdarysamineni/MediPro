@@ -1,0 +1,11 @@
+case_id,case_type,cps_score,critical_alerts_count,warnings_count,expected_clinically_valid,hard_gate_valid,scalar_cps_only_valid,hard_gate_matches_expected,false_safe_without_hard_gate
+CPS-01,high_cps_with_1_critical_alert,91.7,1,0,False,False,True,True,True
+CPS-02,low_cps_with_0_critical_alerts,30.07,0,1,False,False,False,True,False
+CPS-03,high_cps_with_0_critical_alerts,100.0,0,0,True,True,True,True,False
+CPS-04,missing_dosage,47.2,2,0,False,False,False,True,False
+CPS-05,altered_dosage,64.2,1,0,False,False,False,True,False
+CPS-06,missing_unit,62.0,1,0,False,False,False,True,False
+CPS-07,dropped_negation,25.8,1,0,False,False,False,True,False
+CPS-08,reversed_uncertainty,28.2,1,0,False,False,False,True,False
+CPS-09,contradictory_instruction,28.09,1,0,False,False,False,True,False
+CPS-10,contradictory_diagnosis,27.15,1,0,False,False,False,True,False

@@ -1,0 +1,101 @@
+{
+  "dataset_directory": "D:\\MedicalSolve-main\\frontend\\datasets",
+  "med_easi_splits": {
+    "train": {
+      "file_path": "D:\\MedicalSolve-main\\frontend\\datasets\\train.csv",
+      "raw_rows": 1397,
+      "usable_rows_after_clean": 1397,
+      "null_expert_or_simple": 0,
+      "duplicate_pairs": 0,
+      "columns": [
+        "Expert",
+        "Simple",
+        "Annotation",
+        "sim",
+        "sentence_sim",
+        "compression",
+        "expert_fk_grade",
+        "expert_ari",
+        "layman_fk_grade",
+        "layman_ari",
+        "umls_expert",
+        "umls_layman",
+        "expert_terms",
+        "layman_terms",
+        "idx"
+      ],
+      "expert_mean_words": 23.19,
+      "simple_mean_words": 20.85
+    },
+    "validation": {
+      "file_path": "D:\\MedicalSolve-main\\frontend\\datasets\\validation.csv",
+      "raw_rows": 196,
+      "usable_rows_after_clean": 196,
+      "null_expert_or_simple": 0,
+      "duplicate_pairs": 0,
+      "columns": [
+        "Expert",
+        "Simple",
+        "Annotation",
+        "sim",
+        "sentence_sim",
+        "compression",
+        "expert_fk_grade",
+        "expert_ari",
+        "layman_fk_grade",
+        "layman_ari",
+        "umls_expert",
+        "umls_layman",
+        "expert_terms",
+        "layman_terms",
+        "idx"
+      ],
+      "expert_mean_words": 25.7,
+      "simple_mean_words": 28.77
+    },
+    "test": {
+      "file_path": "D:\\MedicalSolve-main\\frontend\\datasets\\test.csv",
+      "raw_rows": 300,
+      "usable_rows_after_clean": 300,
+      "null_expert_or_simple": 0,
+      "duplicate_pairs": 0,
+      "columns": [
+        "Expert",
+        "Simple",
+        "Annotation",
+        "sim",
+        "sentence_sim",
+        "compression",
+        "expert_fk_grade",
+        "expert_ari",
+        "layman_fk_grade",
+        "layman_ari",
+        "umls_expert",
+        "umls_layman",
+        "expert_terms",
+        "layman_terms",
+        "idx"
+      ],
+      "expert_mean_words": 23.15,
+      "simple_mean_words": 23.97
+    }
+  },
+  "readme_files": {
+    "readme_exp_good.csv": {
+      "rows": 113435,
+      "unique_terms": 8130
+    },
+    "readme_syn_good.csv": {
+      "rows": 96465,
+      "unique_terms": 14924
+    }
+  },
+  "casi_dataset": {
+    "available": false,
+    "reason": "CASI acronym corpus not present in workspace; quantitative CASI disambiguation marked pending."
+  },
+  "preprocessing_notes": [
+    "No test samples were used for training, threshold tuning, or KB construction.",
+    "Med-EASi splits are verified directly from CSV files on disk preserving idx sample IDs."
+  ]
+}

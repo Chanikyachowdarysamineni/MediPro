@@ -1,0 +1,80 @@
+{
+  "1. Original Text (Unmodified)": {
+    "sample_count": 30,
+    "flesch_reading_ease": 23.55,
+    "flesch_kincaid_grade": 14.62,
+    "rouge_1": 0.4334,
+    "rouge_2": 0.2573,
+    "rouge_l": 0.392,
+    "bleu": 0.2082,
+    "semantic_cosine_similarity": 1.0,
+    "clinical_preservation_score": 13.33,
+    "safety_violation_rate": "0.0%",
+    "mean_latency_ms": 0.0
+  },
+  "2. Rule-Based Replacement": {
+    "sample_count": 30,
+    "flesch_reading_ease": 23.64,
+    "flesch_kincaid_grade": 14.62,
+    "rouge_1": 0.4256,
+    "rouge_2": 0.2477,
+    "rouge_l": 0.3842,
+    "bleu": 0.194,
+    "semantic_cosine_similarity": 0.9975,
+    "clinical_preservation_score": 13.33,
+    "safety_violation_rate": "0.0%",
+    "mean_latency_ms": 2.39
+  },
+  "3. Pretrained T5 Baseline": {
+    "sample_count": 30,
+    "flesch_reading_ease": 23.23,
+    "flesch_kincaid_grade": 15.03,
+    "rouge_1": 0.3848,
+    "rouge_2": 0.2221,
+    "rouge_l": 0.3459,
+    "bleu": 0.1532,
+    "semantic_cosine_similarity": 0.8777,
+    "clinical_preservation_score": 3.33,
+    "safety_violation_rate": "16.7%",
+    "mean_latency_ms": 1057.21
+  },
+  "4. Fine-Tuned T5 (Med-EASi)": {
+    "sample_count": 30,
+    "flesch_reading_ease": 26.81,
+    "flesch_kincaid_grade": 14.3,
+    "rouge_1": 0.3997,
+    "rouge_2": 0.2292,
+    "rouge_l": 0.358,
+    "bleu": 0.1597,
+    "semantic_cosine_similarity": 0.8962,
+    "clinical_preservation_score": 3.33,
+    "safety_violation_rate": "16.7%",
+    "mean_latency_ms": 906.85
+  },
+  "5. RAG Terminology Grounding": {
+    "sample_count": 30,
+    "flesch_reading_ease": 23.3,
+    "flesch_kincaid_grade": 14.7,
+    "rouge_1": 0.4282,
+    "rouge_2": 0.2509,
+    "rouge_l": 0.3867,
+    "bleu": 0.198,
+    "semantic_cosine_similarity": 0.9988,
+    "clinical_preservation_score": 13.33,
+    "safety_violation_rate": "0.0%",
+    "mean_latency_ms": 2.7
+  },
+  "6. Proposed Hybrid (RAG + Fine-Tuned + Safety)": {
+    "sample_count": 30,
+    "flesch_reading_ease": 23.55,
+    "flesch_kincaid_grade": 14.62,
+    "rouge_1": 0.4334,
+    "rouge_2": 0.2573,
+    "rouge_l": 0.392,
+    "bleu": 0.2082,
+    "semantic_cosine_similarity": 1.0,
+    "clinical_preservation_score": 13.33,
+    "safety_violation_rate": "0.0%",
+    "mean_latency_ms": 42.97
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "model_name": "t5-small",
+  "seed": 42,
+  "epochs": 1,
+  "batch_size": 4,
+  "learning_rate": 0.0003,
+  "training_samples": 12,
+  "validation_samples": 2,
+  "duration_seconds": 26.44,
+  "final_train_loss": 3.279,
+  "final_val_loss": 2.1173,
+  "training_history": {
+    "epoch": [
+      1
+    ],
+    "train_loss": [
+      3.279
+    ],
+    "val_loss": [
+      2.1173
+    ]
+  },
+  "saved_at": "2026-11-25T07:15:18.373278"
+}

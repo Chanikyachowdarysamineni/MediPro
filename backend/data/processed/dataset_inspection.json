@@ -1,0 +1,566 @@
+{
+  "dataset_directory": "D:\\MedicalSolve-main\\frontend\\datasets",
+  "total_files": 9,
+  "datasets": {
+    "readme_exp.csv": {
+      "filename": "readme_exp.csv",
+      "file_size_mb": 174.27,
+      "records": 307553,
+      "columns_count": 5,
+      "columns": [
+        "Unnamed: 0",
+        "ann_text",
+        "split_print",
+        "gpt_generated",
+        "gpt_text_to_annotate"
+      ],
+      "missing_values": {
+        "Unnamed: 0": 0,
+        "ann_text": 2,
+        "split_print": 0,
+        "gpt_generated": 0,
+        "gpt_text_to_annotate": 0
+      },
+      "total_missing_values": 2,
+      "duplicate_records": 0,
+      "usable_samples": 307553,
+      "sample_preview": [
+        {
+          "Unnamed: 0": 0,
+          "ann_text": "Virt - Vite",
+          "split_print": "['Virt', ' - ', 'The determination of the amount of Vitamin E present in a sample.']",
+          "gpt_generated": "Virt - Vite is a blend of essential vitamins like B-6, B-12, and folic acid for those who need a health boost.",
+          "gpt_text_to_annotate": "Virt - Vite 2.5 - 25 - 1 MG Oral Tablet containing Vitamin B complex with folic acid and vitamin c; take 1 tab po qd. Allergies: No Known Drug Allergies. Recorded By: [ * * PERSON * * ]; [ * * DATE * * ] 12:21:32 PM. Vitals: All Vital Signs [ Data Includes: Last 1 Instance ] * * Printed in Appendix # 1 below."
+        },
+        {
+          "Unnamed: 0": 1,
+          "ann_text": "MG ",
+          "split_print": "['A measure of weight. A milligram is approximately 450,000 times smaller than a pound and 28,000 times smaller than an ounce.', ' ']",
+          "gpt_generated": "A small dose of something, typically a medication.",
+          "gpt_text_to_annotate": "Virt - Vite 2.5 - 25 - 1 MG Oral Tablet containing Vitamin B complex with folic acid and vitamin c; take 1 tab po qd. Allergies: No Known Drug Allergies. Recorded By: [ * * PERSON * * ]; [ * * DATE * * ] 12:21:32 PM. Vitals: All Vital Signs [ Data Includes: Last 1 Instance ] * * Printed in Appendix # 1 below."
+        }
+      ],
+      "jargon_statistics": {
+        "unique_medical_terms": 42692,
+        "target_def_column": "split_print",
+        "lay_def_column": "gpt_generated",
+        "context_column": "gpt_text_to_annotate"
+      }
+    },
+    "readme_exp_bad.csv": {
+      "filename": "readme_exp_bad.csv",
+      "file_size_mb": 90.79,
+      "records": 176715,
+      "columns_count": 5,
+      "columns": [
+        "Unnamed: 0",
+        "ann_text",
+        "split_print",
+        "gpt_generated",
+        "gpt_text_to_annotate"
+      ],
+      "missing_values": {
+        "Unnamed: 0": 0,
+        "ann_text": 2,
+        "split_print": 0,
+        "gpt_generated": 0,
+        "gpt_text_to_annotate": 0
+      },
+      "total_missing_values": 2,
+      "duplicate_records": 0,
+      "usable_samples": 176715,
+      "sample_preview": [
+        {
+          "Unnamed: 0": 0,
+          "ann_text": "Virt - Vite",
+          "split_print": "['Virt', ' - ', 'The determination of the amount of Vitamin E present in a sample.']",
+          "gpt_generated": "Virt - Vite is a blend of essential vitamins like B-6, B-12, and folic acid for those who need a health boost.",
+          "gpt_text_to_annotate": "Virt - Vite 2.5 - 25 - 1 MG Oral Tablet containing Vitamin B complex with folic acid and vitamin c; take 1 tab po qd. Allergies: No Known Drug Allergies. Recorded By: [ * * PERSON * * ]; [ * * DATE * * ] 12:21:32 PM. Vitals: All Vital Signs [ Data Includes: Last 1 Instance ] * * Printed in Appendix # 1 below."
+        },
+        {
+          "Unnamed: 0": 1,
+          "ann_text": "MG ",
+          "split_print": "['A measure of weight. A milligram is approximately 450,000 times smaller than a pound and 28,000 times smaller than an ounce.', ' ']",
+          "gpt_generated": "A small dose of something, typically a medication.",
+          "gpt_text_to_annotate": "Virt - Vite 2.5 - 25 - 1 MG Oral Tablet containing Vitamin B complex with folic acid and vitamin c; take 1 tab po qd. Allergies: No Known Drug Allergies. Recorded By: [ * * PERSON * * ]; [ * * DATE * * ] 12:21:32 PM. Vitals: All Vital Signs [ Data Includes: Last 1 Instance ] * * Printed in Appendix # 1 below."
+        }
+      ],
+      "jargon_statistics": {
+        "unique_medical_terms": 32944,
+        "target_def_column": "split_print",
+        "lay_def_column": "gpt_generated",
+        "context_column": "gpt_text_to_annotate"
+      }
+    },
+    "readme_exp_good.csv": {
+      "filename": "readme_exp_good.csv",
+      "file_size_mb": 63.36,
+      "records": 113435,
+      "columns_count": 5,
+      "columns": [
+        "Unnamed: 0",
+        "ann_text",
+        "split_print",
+        "gpt_generated",
+        "gpt_text_to_annotate"
+      ],
+      "missing_values": {
+        "Unnamed: 0": 0,
+        "ann_text": 0,
+        "split_print": 0,
+        "gpt_generated": 0,
+        "gpt_text_to_annotate": 0
+      },
+      "total_missing_values": 0,
+      "duplicate_records": 0,
+      "usable_samples": 113435,
+      "sample_preview": [
+        {
+          "Unnamed: 0": 0,
+          "ann_text": "Oral",
+          "split_print": "['A substance intended for administration through the mouth.']",
+          "gpt_generated": "Oral means something you take by mouth.",
+          "gpt_text_to_annotate": "Virt - Vite 2.5 - 25 - 1 MG Oral Tablet containing Vitamin B complex with folic acid and vitamin c; take 1 tab po qd. Allergies: No Known Drug Allergies. Recorded By: [ * * PERSON * * ]; [ * * DATE * * ] 12:21:32 PM. Vitals: All Vital Signs [ Data Includes: Last 1 Instance ] * * Printed in Appendix # 1 below."
+        },
+        {
+          "Unnamed: 0": 1,
+          "ann_text": "Vitamin B complex",
+          "split_print": "['A group of water-soluble vitamins, some of which are COENZYMES.']",
+          "gpt_generated": "Essential group of vitamins that the body needs for proper function in small amounts.",
+          "gpt_text_to_annotate": "Virt - Vite 2.5 - 25 - 1 MG Oral Tablet containing Vitamin B complex with folic acid and vitamin c; take 1 tab po qd. Allergies: No Known Drug Allergies. Recorded By: [ * * PERSON * * ]; [ * * DATE * * ] 12:21:32 PM. Vitals: All Vital Signs [ Data Includes: Last 1 Instance ] * * Printed in Appendix # 1 below."
+        }
+      ],
+      "jargon_statistics": {
+        "unique_medical_terms": 11169,
+        "target_def_column": "split_print",
+        "lay_def_column": "gpt_generated",
+        "context_column": "gpt_text_to_annotate"
+      }
+    },
+    "readme_syn.csv": {
+      "filename": "readme_syn.csv",
+      "file_size_mb": 75.09,
+      "records": 171406,
+      "columns_count": 5,
+      "columns": [
+        "Unnamed: 0",
+        "ann_text",
+        "gen_def",
+        "gpt_generated",
+        "gpt_text_to_annotate"
+      ],
+      "missing_values": {
+        "Unnamed: 0": 0,
+        "ann_text": 1,
+        "gen_def": 0,
+        "gpt_generated": 0,
+        "gpt_text_to_annotate": 0
+      },
+      "total_missing_values": 1,
+      "duplicate_records": 0,
+      "usable_samples": 171406,
+      "sample_preview": [
+        {
+          "Unnamed: 0": 0,
+          "ann_text": "Virt - Vite",
+          "gen_def": "Virt-Vite is a combination of vitamins B complex, folic acid, and vitamin C in an oral tablet form, taken once daily. It is used to supplement the body's natural levels of these vitamins.\"]",
+          "gpt_generated": "Virt - Vite is a blend of essential vitamins like B-6, B-12, and folic acid for those who need a health boost.",
+          "gpt_text_to_annotate": "Virt - Vite 2.5 - 25 - 1 MG Oral Tablet containing Vitamin B complex with folic acid and vitamin c; take 1 tab po qd. Allergies: No Known Drug Allergies. Recorded By: [ * * PERSON * * ]; [ * * DATE * * ] 12:21:32 PM. Vitals: All Vital Signs [ Data Includes: Last 1 Instance ] * * Printed in Appendix # 1 below."
+        },
+        {
+          "Unnamed: 0": 1,
+          "ann_text": "MG ",
+          "gen_def": "Milligram, a unit of measurement of mass in the metric system equal to one thousandth of a gram.']",
+          "gpt_generated": "A small dose of something, typically a medication.",
+          "gpt_text_to_annotate": "Virt - Vite 2.5 - 25 - 1 MG Oral Tablet containing Vitamin B complex with folic acid and vitamin c; take 1 tab po qd. Allergies: No Known Drug Allergies. Recorded By: [ * * PERSON * * ]; [ * * DATE * * ] 12:21:32 PM. Vitals: All Vital Signs [ Data Includes: Last 1 Instance ] * * Printed in Appendix # 1 below."
+        }
+      ],
+      "jargon_statistics": {
+        "unique_medical_terms": 32391,
+        "target_def_column": "gen_def",
+        "lay_def_column": "gpt_generated",
+        "context_column": "gpt_text_to_annotate"
+      }
+    },
+    "readme_syn_bad.csv": {
+      "filename": "readme_syn_bad.csv",
+      "file_size_mb": 33.08,
+      "records": 74941,
+      "columns_count": 5,
+      "columns": [
+        "Unnamed: 0",
+        "ann_text",
+        "gen_def",
+        "gpt_generated",
+        "gpt_text_to_annotate"
+      ],
+      "missing_values": {
+        "Unnamed: 0": 0,
+        "ann_text": 1,
+        "gen_def": 0,
+        "gpt_generated": 0,
+        "gpt_text_to_annotate": 0
+      },
+      "total_missing_values": 1,
+      "duplicate_records": 0,
+      "usable_samples": 74941,
+      "sample_preview": [
+        {
+          "Unnamed: 0": 0,
+          "ann_text": "Tablet",
+          "gen_def": "A small, solid, usually round pharmaceutical dosage form containing a medicinal substance, which is intended to be taken orally.']",
+          "gpt_generated": "A tablet is a small medicine pill.",
+          "gpt_text_to_annotate": "Virt - Vite 2.5 - 25 - 1 MG Oral Tablet containing Vitamin B complex with folic acid and vitamin c; take 1 tab po qd. Allergies: No Known Drug Allergies. Recorded By: [ * * PERSON * * ]; [ * * DATE * * ] 12:21:32 PM. Vitals: All Vital Signs [ Data Includes: Last 1 Instance ] * * Printed in Appendix # 1 below."
+        },
+        {
+          "Unnamed: 0": 1,
+          "ann_text": "folic acid",
+          "gen_def": "A water-soluble vitamin of the B complex found in many foods, especially liver, leafy green vegetables, and citrus fruits, and used in the treatment of anemia and other conditions.']",
+          "gpt_generated": "Folic acid is a type of vitamin B.",
+          "gpt_text_to_annotate": "Virt - Vite 2.5 - 25 - 1 MG Oral Tablet containing Vitamin B complex with folic acid and vitamin c; take 1 tab po qd. Allergies: No Known Drug Allergies. Recorded By: [ * * PERSON * * ]; [ * * DATE * * ] 12:21:32 PM. Vitals: All Vital Signs [ Data Includes: Last 1 Instance ] * * Printed in Appendix # 1 below."
+        }
+      ],
+      "jargon_statistics": {
+        "unique_medical_terms": 17602,
+        "target_def_column": "gen_def",
+        "lay_def_column": "gpt_generated",
+        "context_column": "gpt_text_to_annotate"
+      }
+    },
+    "readme_syn_good.csv": {
+      "filename": "readme_syn_good.csv",
+      "file_size_mb": 41.93,
+      "records": 96465,
+      "columns_count": 5,
+      "columns": [
+        "Unnamed: 0",
+        "ann_text",
+        "gen_def",
+        "gpt_generated",
+        "gpt_text_to_annotate"
+      ],
+      "missing_values": {
+        "Unnamed: 0": 0,
+        "ann_text": 0,
+        "gen_def": 0,
+        "gpt_generated": 0,
+        "gpt_text_to_annotate": 0
+      },
+      "total_missing_values": 0,
+      "duplicate_records": 0,
+      "usable_samples": 96465,
+      "sample_preview": [
+        {
+          "Unnamed: 0": 0,
+          "ann_text": "Virt - Vite",
+          "gen_def": "Virt-Vite is a combination of vitamins B complex, folic acid, and vitamin C in an oral tablet form, taken once daily. It is used to supplement the body's natural levels of these vitamins.\"]",
+          "gpt_generated": "Virt - Vite is a blend of essential vitamins like B-6, B-12, and folic acid for those who need a health boost.",
+          "gpt_text_to_annotate": "Virt - Vite 2.5 - 25 - 1 MG Oral Tablet containing Vitamin B complex with folic acid and vitamin c; take 1 tab po qd. Allergies: No Known Drug Allergies. Recorded By: [ * * PERSON * * ]; [ * * DATE * * ] 12:21:32 PM. Vitals: All Vital Signs [ Data Includes: Last 1 Instance ] * * Printed in Appendix # 1 below."
+        },
+        {
+          "Unnamed: 0": 1,
+          "ann_text": "MG ",
+          "gen_def": "Milligram, a unit of measurement of mass in the metric system equal to one thousandth of a gram.']",
+          "gpt_generated": "A small dose of something, typically a medication.",
+          "gpt_text_to_annotate": "Virt - Vite 2.5 - 25 - 1 MG Oral Tablet containing Vitamin B complex with folic acid and vitamin c; take 1 tab po qd. Allergies: No Known Drug Allergies. Recorded By: [ * * PERSON * * ]; [ * * DATE * * ] 12:21:32 PM. Vitals: All Vital Signs [ Data Includes: Last 1 Instance ] * * Printed in Appendix # 1 below."
+        }
+      ],
+      "jargon_statistics": {
+        "unique_medical_terms": 18325,
+        "target_def_column": "gen_def",
+        "lay_def_column": "gpt_generated",
+        "context_column": "gpt_text_to_annotate"
+      }
+    },
+    "test.csv": {
+      "filename": "test.csv",
+      "file_size_mb": 1.5,
+      "records": 300,
+      "columns_count": 15,
+      "columns": [
+        "Expert",
+        "Simple",
+        "Annotation",
+        "sim",
+        "sentence_sim",
+        "compression",
+        "expert_fk_grade",
+        "expert_ari",
+        "layman_fk_grade",
+        "layman_ari",
+        "umls_expert",
+        "umls_layman",
+        "expert_terms",
+        "layman_terms",
+        "idx"
+      ],
+      "missing_values": {
+        "Expert": 0,
+        "Simple": 0,
+        "Annotation": 0,
+        "sim": 0,
+        "sentence_sim": 0,
+        "compression": 0,
+        "expert_fk_grade": 0,
+        "expert_ari": 0,
+        "layman_fk_grade": 0,
+        "layman_ari": 0,
+        "umls_expert": 0,
+        "umls_layman": 0,
+        "expert_terms": 0,
+        "layman_terms": 0,
+        "idx": 0
+      },
+      "total_missing_values": 0,
+      "duplicate_records": 0,
+      "usable_samples": 300,
+      "sample_preview": [
+        {
+          "Expert": "Intervention for obese adolescents should be focused on developing healthy eating and exercise habits rather than on losing a specific amount of weight.",
+          "Simple": "The treatment of adolescent obesity is focused on developing healthy eating and exercise habits rather than on losing a specific amount of weight.",
+          "Annotation": "<ins>The</ins> <rep>Intervention for obese adolescents should be<by>treatment of adolescent obesity is</rep> focused on developing healthy eating and exercise habits rather than on losing a specific amount of weight.",
+          "sim": 0.872483221,
+          "sentence_sim": 0.925407052,
+          "compression": 0.960526316,
+          "expert_fk_grade": 13.4,
+          "expert_ari": 16.7,
+          "layman_fk_grade": 13.4,
+          "layman_ari": 15.5,
+          "umls_expert": "[[{'start': 0, 'end': 12, 'ngram': 'Intervention', 'term': 'Intervention', 'cui': 'C1948041', 'similarity': 1.0, 'semtypes': {'T061'}, 'preferred': 1, 'preferred_term': None}, {'start': 0, 'end': 12, 'ngram': 'Intervention', 'term': 'Interventions', 'cui': 'C2979881', 'similarity': 0.9090909090909091, 'semtypes': {'T201'}, 'preferred': 1, 'preferred_term': None}, {'start': 0, 'end': 12, 'ngram': 'Intervention', 'term': 'intervention', 'cui': 'C0886296', 'similarity': 0.8181818181818182, 'semtypes': {'T058'}, 'preferred': 1, 'preferred_term': None}, {'start': 0, 'end': 12, 'ngram': 'Intervention', 'term': 'intervention', 'cui': 'C1948041', 'similarity': 0.8181818181818182, 'semtypes': {'T061'}, 'preferred': 1, 'preferred_term': None}, {'start': 0, 'end': 12, 'ngram': 'Intervention', 'term': 'interventions', 'cui': 'C0886296', 'similarity': 0.75, 'semtypes': {'T058'}, 'preferred': 1, 'preferred_term': None}, {'start': 0, 'end': 12, 'ngram': 'Intervention', 'term': 'Interventions', 'cui': 'C1273869', 'similarity': 0.9090909090909091, 'semtypes': {'T058'}, 'preferred': 0, 'preferred_term': None}], [{'start': 126, 'end': 134, 'ngram': 'specific', 'term': 'specific', 'cui': 'C1552740', 'similarity': 1.0, 'semtypes': {'T170'}, 'preferred': 1, 'preferred_term': None}], [{'start': 75, 'end': 81, 'ngram': 'eating', 'term': 'eating', 'cui': 'C0013470', 'similarity': 1.0, 'semtypes': {'T040'}, 'preferred': 0, 'preferred_term': None}], [{'start': 145, 'end': 151, 'ngram': 'weight', 'term': 'weight', 'cui': 'C1305866', 'similarity': 1.0, 'semtypes': {'T060'}, 'preferred': 1, 'preferred_term': None}], [{'start': 17, 'end': 22, 'ngram': 'obese', 'term': 'obese', 'cui': 'C0028754', 'similarity': 1.0, 'semtypes': {'T047'}, 'preferred': 1, 'preferred_term': None}], [{'start': 82, 'end': 94, 'ngram': 'and exercise', 'term': 'hand exercise', 'cui': 'C0454330', 'similarity': 0.9090909090909091, 'semtypes': {'T061'}, 'preferred': 1, 'preferred_term': None}], [{'start': 135, 'end': 141, 'ngram': 'amount', 'term': 'mount', 'cui': 'C0449878', 'similarity': 0.75, 'semtypes': {'T033'}, 'preferred': 1, 'preferred_term': None}]]",
+          "umls_layman": "[[{'start': 4, 'end': 13, 'ngram': 'treatment', 'term': 'treatment', 'cui': 'C0087111', 'similarity': 1.0, 'semtypes': {'T061'}, 'preferred': 1, 'preferred_term': None}, {'start': 4, 'end': 13, 'ngram': 'treatment', 'term': 'treatment', 'cui': 'C3887704', 'similarity': 1.0, 'semtypes': {'T058'}, 'preferred': 1, 'preferred_term': None}, {'start': 4, 'end': 13, 'ngram': 'treatment', 'term': 'treatments', 'cui': 'C0087111', 'similarity': 0.875, 'semtypes': {'T061'}, 'preferred': 1, 'preferred_term': None}, {'start': 4, 'end': 13, 'ngram': 'treatment', 'term': 'cotreatment', 'cui': 'C0009429', 'similarity': 0.7777777777777778, 'semtypes': {'T061'}, 'preferred': 1, 'preferred_term': None}, {'start': 4, 'end': 13, 'ngram': 'treatment', 'term': 'retreatment', 'cui': 'C0376495', 'similarity': 0.7777777777777778, 'semtypes': {'T061'}, 'preferred': 1, 'preferred_term': None}, {'start': 4, 'end': 13, 'ngram': 'treatment', 'term': 'Treatment', 'cui': 'C1533734', 'similarity': 0.75, 'semtypes': {'T061'}, 'preferred': 1, 'preferred_term': None}, {'start': 4, 'end': 13, 'ngram': 'treatment', 'term': 'no treatment', 'cui': 'C0746919', 'similarity': 0.7, 'semtypes': {'T033'}, 'preferred': 1, 'preferred_term': None}, {'start': 4, 'end': 13, 'ngram': 'treatment', 'term': 'nontreatment', 'cui': 'C0679860', 'similarity': 0.7, 'semtypes': {'T058'}, 'preferred': 1, 'preferred_term': None}, {'start': 4, 'end': 13, 'ngram': 'treatment', 'term': 'Retreatment', 'cui': 'C0376495', 'similarity': 0.7777777777777778, 'semtypes': {'T061'}, 'preferred': 0, 'preferred_term': None}, {'start': 4, 'end': 13, 'ngram': 'treatment', 'term': 'Treatment', 'cui': 'C0087111', 'similarity': 0.75, 'semtypes': {'T061'}, 'preferred': 0, 'preferred_term': None}, {'start': 4, 'end': 13, 'ngram': 'treatment', 'term': 'Retreatments', 'cui': 'C0376495', 'similarity': 0.7, 'semtypes': {'T061'}, 'preferred': 0, 'preferred_term': None}, {'start': 4, 'end': 13, 'ngram': 'treatment', 'term': 'co-treatment', 'cui': 'C0814472', 'similarity': 0.7, 'semtypes': {'T058'}, 'preferred': 0, 'preferred_term': None}], [{'start': 120, 'end': 128, 'ngram': 'specific', 'term': 'specific', 'cui': 'C1552740', 'similarity': 1.0, 'semtypes': {'T170'}, 'preferred': 1, 'preferred_term': None}], [{'start': 28, 'end': 35, 'ngram': 'obesity', 'term': 'obesity', 'cui': 'C0028754', 'similarity': 1.0, 'semtypes': {'T047'}, 'preferred': 0, 'preferred_term': None}], [{'start': 69, 'end': 75, 'ngram': 'eating', 'term': 'eating', 'cui': 'C0013470', 'similarity': 1.0, 'semtypes': {'T040'}, 'preferred': 0, 'preferred_term': None}], [{'start': 139, 'end': 145, 'ngram': 'weight', 'term': 'weight', 'cui': 'C1305866', 'similarity': 1.0, 'semtypes': {'T060'}, 'preferred': 1, 'preferred_term': None}], [{'start': 76, 'end': 88, 'ngram': 'and exercise', 'term': 'hand exercise', 'cui': 'C0454330', 'similarity': 0.9090909090909091, 'semtypes': {'T061'}, 'preferred': 1, 'preferred_term': None}], [{'start': 129, 'end': 135, 'ngram': 'amount', 'term': 'mount', 'cui': 'C0449878', 'similarity': 0.75, 'semtypes': {'T033'}, 'preferred': 1, 'preferred_term': None}]]",
+          "expert_terms": "['Intervention', 'weight', 'eating', 'specific', 'mount', 'hand exercise', 'obese']",
+          "layman_terms": "['treatment', 'eating', 'weight', 'specific', 'mount', 'hand exercise', 'obesity']",
+          "idx": 244
+        },
+        {
+          "Expert": "The liver may be enlarged, hard, or tender; massive hepatomegaly with easily palpable nodules signifies advanced disease.",
+          "Simple": "Typically, the liver is enlarged and hard. It may feel tender and often lumpy.",
+          "Annotation": "<ins>Typically,</ins> the liver <rep>may be<by>is</rep> enlarged <del>,</del> <ins>and</ins> hard <del>, or</del> <ins>. It may feel</ins> tender <del>; massive hepatomegaly with</del> <rep>easily palpable nodules<by>and often lumpy</rep> <del>signifies advanced disease</del>.",
+          "sim": 0.4623115579999999,
+          "sentence_sim": 0.727705002,
+          "compression": 0.644628099,
+          "expert_fk_grade": 12.3,
+          "expert_ari": 16.2,
+          "layman_fk_grade": 4.8,
+          "layman_ari": 3.9,
+          "umls_expert": "[[{'start': 104, 'end': 120, 'ngram': 'advanced disease', 'term': 'advanced disease', 'cui': 'C0679246', 'similarity': 1.0, 'semtypes': {'T033'}, 'preferred': 1, 'preferred_term': None}], [{'start': 86, 'end': 93, 'ngram': 'nodules', 'term': 'nodules', 'cui': 'C0228505', 'similarity': 1.0, 'semtypes': {'T023'}, 'preferred': 1, 'preferred_term': None}], [{'start': 4, 'end': 9, 'ngram': 'liver', 'term': 'liver', 'cui': 'C0023884', 'similarity': 1.0, 'semtypes': {'T023'}, 'preferred': 0, 'preferred_term': None}], [{'start': 52, 'end': 64, 'ngram': 'hepatomegaly', 'term': 'No hepatomegaly', 'cui': 'C1856554', 'similarity': 0.7692307692307693, 'semtypes': {'T033'}, 'preferred': 1, 'preferred_term': None}, {'start': 52, 'end': 64, 'ngram': 'hepatomegaly', 'term': 'hepatomegaly', 'cui': 'C0019209', 'similarity': 1.0, 'semtypes': {'T184'}, 'preferred': 0, 'preferred_term': None}], [{'start': 17, 'end': 25, 'ngram': 'enlarged', 'term': 'Enlarged', 'cui': 'C1293134', 'similarity': 0.7142857142857143, 'semtypes': {'T061'}, 'preferred': 1, 'preferred_term': None}]]",
+          "umls_layman": "[[{'start': 15, 'end': 20, 'ngram': 'liver', 'term': 'liver', 'cui': 'C0023884', 'similarity': 1.0, 'semtypes': {'T023'}, 'preferred': 0, 'preferred_term': None}], [{'start': 50, 'end': 54, 'ngram': 'feel', 'term': 'feel', 'cui': 'C0013987', 'similarity': 1.0, 'semtypes': {'T041'}, 'preferred': 1, 'preferred_term': None}], [{'start': 66, 'end': 71, 'ngram': 'often', 'term': 'soften', 'cui': 'C0870079', 'similarity': 0.75, 'semtypes': {'T067'}, 'preferred': 1, 'preferred_term': None}], [{'start': 24, 'end': 32, 'ngram': 'enlarged', 'term': 'Enlarged', 'cui': 'C1293134', 'similarity': 0.7142857142857143, 'semtypes': {'T061'}, 'preferred': 1, 'preferred_term': None}]]",
+          "expert_terms": "['Enlarged', 'liver', 'No hepatomegaly', 'advanced disease', 'nodules']",
+          "layman_terms": "['liver', 'feel', 'Enlarged', 'soften']",
+          "idx": 461
+        }
+      ],
+      "text_statistics": {
+        "expert_avg_words": 23.15,
+        "expert_min_words": 1,
+        "expert_max_words": 136,
+        "simple_avg_words": 23.97,
+        "simple_min_words": 2,
+        "simple_max_words": 110
+      },
+      "readability_statistics": {
+        "avg_expert_fk_grade": 12.25,
+        "avg_layman_fk_grade": 10.24,
+        "avg_sentence_similarity": 0.744
+      }
+    },
+    "train.csv": {
+      "filename": "train.csv",
+      "file_size_mb": 5.92,
+      "records": 1397,
+      "columns_count": 15,
+      "columns": [
+        "Expert",
+        "Simple",
+        "Annotation",
+        "sim",
+        "sentence_sim",
+        "compression",
+        "expert_fk_grade",
+        "expert_ari",
+        "layman_fk_grade",
+        "layman_ari",
+        "umls_expert",
+        "umls_layman",
+        "expert_terms",
+        "layman_terms",
+        "idx"
+      ],
+      "missing_values": {
+        "Expert": 0,
+        "Simple": 0,
+        "Annotation": 0,
+        "sim": 0,
+        "sentence_sim": 0,
+        "compression": 0,
+        "expert_fk_grade": 0,
+        "expert_ari": 0,
+        "layman_fk_grade": 0,
+        "layman_ari": 0,
+        "umls_expert": 0,
+        "umls_layman": 0,
+        "expert_terms": 0,
+        "layman_terms": 0,
+        "idx": 0
+      },
+      "total_missing_values": 0,
+      "duplicate_records": 0,
+      "usable_samples": 1397,
+      "sample_preview": [
+        {
+          "Expert": "75-90 % of the affected people have mild intellectual disability.",
+          "Simple": "People with syndromic intellectual disabilities may have a `` typical look. ''",
+          "Annotation": "<del>75-90 % of the</del> <rep>affected people  have mild intellectual disability.<by>People with syndromic intellectual disabilities</rep> <ins>may have a `` typical look. ''</ins>",
+          "sim": 0.48951049,
+          "sentence_sim": 0.639872432,
+          "compression": 1.2,
+          "expert_fk_grade": 12.7,
+          "expert_ari": 12.4,
+          "layman_fk_grade": 13.1,
+          "layman_ari": 15.1,
+          "umls_expert": "[[{'start': 41, 'end': 64, 'ngram': 'intellectual disability', 'term': 'intellectual disability', 'cui': 'C3714756', 'similarity': 1.0, 'semtypes': {'T048'}, 'preferred': 1, 'preferred_term': None}, {'start': 41, 'end': 64, 'ngram': 'intellectual disability', 'term': 'Intellectual disability', 'cui': 'C3714756', 'similarity': 0.9090909090909091, 'semtypes': {'T048'}, 'preferred': 0, 'preferred_term': None}, {'start': 41, 'end': 64, 'ngram': 'intellectual disability', 'term': 'Intellectual disability, mild', 'cui': 'C0026106', 'similarity': 0.7142857142857143, 'semtypes': {'T048'}, 'preferred': 0, 'preferred_term': None}]]",
+          "umls_layman": "[[{'start': 35, 'end': 47, 'ngram': 'disabilities', 'term': 'disabilities', 'cui': 'C0231170', 'similarity': 1.0, 'semtypes': {'T033'}, 'preferred': 1, 'preferred_term': None}], [{'start': 62, 'end': 69, 'ngram': 'typical', 'term': 'Atypical', 'cui': 'C0741302', 'similarity': 0.8333333333333334, 'semtypes': {'T033'}, 'preferred': 0, 'preferred_term': None}], [{'start': 22, 'end': 34, 'ngram': 'intellectual', 'term': 'intellect', 'cui': 'C2981149', 'similarity': 0.7, 'semtypes': {'T041'}, 'preferred': 1, 'preferred_term': None}], [{'start': 12, 'end': 21, 'ngram': 'syndromic', 'term': 'Nonsyndromic', 'cui': 'C2677304', 'similarity': 0.7, 'semtypes': {'T033'}, 'preferred': 1, 'preferred_term': None}]]",
+          "expert_terms": "['intellectual disability']",
+          "layman_terms": "['disabilities', 'intellect', 'Atypical', 'Nonsyndromic']",
+          "idx": 0
+        },
+        {
+          "Expert": "A bandlike tightness around the chest or abdomen, weakness, tingling, numbness of the feet and legs, and difficulty voiding develop over hours to a few days.",
+          "Simple": "Within hours to a few days, tingling, numbness, and muscle weakness develop in the feet and move upward. Urinating becomes difficult, although some people feel an urgent need to urinate (urgency).",
+          "Annotation": "<del>A bandlike tightness around the chest or abdomen,</del> <ins>Within hours to a few days,</ins> <elab>weakness, tingling, numbness of the feet and legs,<by>tingling, numbness, and muscle weakness develop in the feet and move upward</elab>. <elab>and difficulty voiding develop over hours to a few days<by>Urinating becomes difficult, although some people feel an urgent need to urinate (urgency)</elab>.",
+          "sim": 0.498583569,
+          "sentence_sim": 0.484965503,
+          "compression": 1.248407643,
+          "expert_fk_grade": 12.3,
+          "expert_ari": 15.5,
+          "layman_fk_grade": 9.3,
+          "layman_ari": 11.5,
+          "umls_expert": "[[{'start': 105, 'end': 123, 'ngram': 'difficulty voiding', 'term': 'difficulty voiding', 'cui': 'C0241705', 'similarity': 1.0, 'semtypes': {'T184'}, 'preferred': 1, 'preferred_term': None}], [{'start': 50, 'end': 58, 'ngram': 'weakness', 'term': 'weakness', 'cui': 'C3714552', 'similarity': 1.0, 'semtypes': {'T184'}, 'preferred': 0, 'preferred_term': None}], [{'start': 60, 'end': 68, 'ngram': 'tingling', 'term': 'tingling', 'cui': 'C2242996', 'similarity': 1.0, 'semtypes': {'T184'}, 'preferred': 0, 'preferred_term': None}], [{'start': 70, 'end': 78, 'ngram': 'numbness', 'term': 'numbness', 'cui': 'C0020580', 'similarity': 1.0, 'semtypes': {'T033'}, 'preferred': 1, 'preferred_term': None}, {'start': 70, 'end': 78, 'ngram': 'numbness', 'term': 'numbness', 'cui': 'C0028643', 'similarity': 1.0, 'semtypes': {'T184'}, 'preferred': 0, 'preferred_term': None}, {'start': 70, 'end': 78, 'ngram': 'numbness', 'term': 'Numbness', 'cui': 'C0020580', 'similarity': 0.7142857142857143, 'semtypes': {'T033'}, 'preferred': 0, 'preferred_term': None}, {'start': 70, 'end': 78, 'ngram': 'numbness', 'term': 'Numbness', 'cui': 'C0028643', 'similarity': 0.7142857142857143, 'semtypes': {'T184'}, 'preferred': 0, 'preferred_term': None}], [{'start': 41, 'end': 48, 'ngram': 'abdomen', 'term': 'abdomen', 'cui': 'C0230168', 'similarity': 1.0, 'semtypes': {'T029'}, 'preferred': 1, 'preferred_term': None}, {'start': 41, 'end': 48, 'ngram': 'abdomen', 'term': 'abdomen', 'cui': 'C0000726', 'similarity': 1.0, 'semtypes': {'T029'}, 'preferred': 0, 'preferred_term': None}], [{'start': 32, 'end': 37, 'ngram': 'chest', 'term': 'chest', 'cui': 'C0817096', 'similarity': 1.0, 'semtypes': {'T029'}, 'preferred': 0, 'preferred_term': None}], [{'start': 86, 'end': 90, 'ngram': 'feet', 'term': 'feet', 'cui': 'C0016504', 'similarity': 1.0, 'semtypes': {'T023'}, 'preferred': 1, 'preferred_term': None}], [{'start': 95, 'end': 99, 'ngram': 'legs', 'term': 'legs', 'cui': 'C1140621', 'similarity': 1.0, 'semtypes': {'T029'}, 'preferred': 1, 'preferred_term': None}], [{'start': 124, 'end': 131, 'ngram': 'develop', 'term': 'developer', 'cui': 'C2363670', 'similarity': 0.7142857142857143, 'semtypes': {'T074'}, 'preferred': 1, 'preferred_term': None}]]",
+          "umls_layman": "[[{'start': 52, 'end': 67, 'ngram': 'muscle weakness', 'term': 'muscle weakness', 'cui': 'C0030552', 'similarity': 1.0, 'semtypes': {'T184'}, 'preferred': 1, 'preferred_term': None}, {'start': 52, 'end': 67, 'ngram': 'muscle weakness', 'term': 'muscle weakness', 'cui': 'C0151786', 'similarity': 1.0, 'semtypes': {'T184'}, 'preferred': 1, 'preferred_term': None}, {'start': 52, 'end': 67, 'ngram': 'muscle weakness', 'term': 'muscle weaknesses', 'cui': 'C0151786', 'similarity': 0.8666666666666667, 'semtypes': {'T184'}, 'preferred': 1, 'preferred_term': None}, {'start': 52, 'end': 67, 'ngram': 'muscle weakness', 'term': 'No muscle weakness', 'cui': 'C1834451', 'similarity': 0.8125, 'semtypes': {'T033'}, 'preferred': 1, 'preferred_term': None}, {'start': 52, 'end': 67, 'ngram': 'muscle weakness', 'term': 'Calf muscle weakness', 'cui': 'C0586738', 'similarity': 0.7222222222222222, 'semtypes': {'T184'}, 'preferred': 1, 'preferred_term': None}, {'start': 52, 'end': 67, 'ngram': 'muscle weakness', 'term': 'Mild muscle weakness', 'cui': 'C2673994', 'similarity': 0.7222222222222222, 'semtypes': {'T033'}, 'preferred': 1, 'preferred_term': None}, {'start': 52, 'end': 67, 'ngram': 'muscle weakness', 'term': 'pain muscle weakness', 'cui': 'C0150841', 'similarity': 0.7222222222222222, 'semtypes': {'T184'}, 'preferred': 1, 'preferred_term': None}, {'start': 52, 'end': 67, 'ngram': 'muscle weakness', 'term': 'muscle weakness pain', 'cui': 'C0150841', 'similarity': 0.7222222222222222, 'semtypes': {'T184'}, 'preferred': 1, 'preferred_term': None}, {'start': 52, 'end': 67, 'ngram': 'muscle weakness', 'term': 'Muscle weakness', 'cui': 'C0151786', 'similarity': 0.8571428571428571, 'semtypes': {'T184'}, 'preferred': 0, 'preferred_term': None}, {'start': 52, 'end': 67, 'ngram': 'muscle weakness', 'term': 'Hand muscle weakness', 'cui': 'C0239831', 'similarity': 0.7222222222222222, 'semtypes': {'T033'}, 'preferred': 0, 'preferred_term': None}, {'start': 52, 'end': 67, 'ngram': 'muscle weakness', 'term': 'Neck muscle weakness', 'cui': 'C0240479', 'similarity': 0.7222222222222222, 'semtypes': {'T033'}, 'preferred': 0, 'preferred_term': None}, {'start': 52, 'end': 67, 'ngram': 'muscle weakness', 'term': 'Limb muscle weakness', 'cui': 'C0587246', 'similarity': 0.7222222222222222, 'semtypes': {'T033'}, 'preferred': 0, 'preferred_term': None}], [{'start': 28, 'end': 36, 'ngram': 'tingling', 'term': 'tingling', 'cui': 'C2242996', 'similarity': 1.0, 'semtypes': {'T184'}, 'preferred': 0, 'preferred_term': None}], [{'start': 38, 'end': 46, 'ngram': 'numbness', 'term': 'numbness', 'cui': 'C0020580', 'similarity': 1.0, 'semtypes': {'T033'}, 'preferred': 1, 'preferred_term': None}, {'start': 38, 'end': 46, 'ngram': 'numbness', 'term': 'numbness', 'cui': 'C0028643', 'similarity': 1.0, 'semtypes': {'T184'}, 'preferred': 0, 'preferred_term': None}, {'start': 38, 'end': 46, 'ngram': 'numbness', 'term': 'Numbness', 'cui': 'C0020580', 'similarity': 0.7142857142857143, 'semtypes': {'T033'}, 'preferred': 0, 'preferred_term': None}, {'start': 38, 'end': 46, 'ngram': 'numbness', 'term': 'Numbness', 'cui': 'C0028643', 'similarity': 0.7142857142857143, 'semtypes': {'T184'}, 'preferred': 0, 'preferred_term': None}], [{'start': 83, 'end': 87, 'ngram': 'feet', 'term': 'feet', 'cui': 'C0016504', 'similarity': 1.0, 'semtypes': {'T023'}, 'preferred': 1, 'preferred_term': None}], [{'start': 92, 'end': 96, 'ngram': 'move', 'term': 'move', 'cui': 'C0560560', 'similarity': 1.0, 'semtypes': {'T040'}, 'preferred': 1, 'preferred_term': None}, {'start': 92, 'end': 96, 'ngram': 'move', 'term': 'move', 'cui': 'C0578671', 'similarity': 1.0, 'semtypes': {'T033'}, 'preferred': 1, 'preferred_term': None}], [{'start': 155, 'end': 159, 'ngram': 'feel', 'term': 'feel', 'cui': 'C0013987', 'similarity': 1.0, 'semtypes': {'T041'}, 'preferred': 1, 'preferred_term': None}], [{'start': 123, 'end': 132, 'ngram': 'difficult', 'term': 'difficulty', 'cui': 'C1299586', 'similarity': 0.875, 'semtypes': {'T033'}, 'preferred': 1, 'preferred_term': None}], [{'start': 68, 'end': 75, 'ngram': 'develop', 'term': 'developer', 'cui': 'C2363670', 'similarity': 0.7142857142857143, 'semtypes': {'T074'}, 'preferred': 1, 'preferred_term': None}]]",
+          "expert_terms": "['developer', 'difficulty voiding', 'chest', 'weakness', 'numbness', 'abdomen', 'legs', 'feet', 'tingling']",
+          "layman_terms": "['developer', 'feel', 'difficulty', 'move', 'muscle weakness', 'numbness', 'feet', 'tingling']",
+          "idx": 3
+        }
+      ],
+      "text_statistics": {
+        "expert_avg_words": 23.19,
+        "expert_min_words": 3,
+        "expert_max_words": 132,
+        "simple_avg_words": 20.85,
+        "simple_min_words": 2,
+        "simple_max_words": 123
+      },
+      "readability_statistics": {
+        "avg_expert_fk_grade": 12.47,
+        "avg_layman_fk_grade": 10.34,
+        "avg_sentence_similarity": 0.815
+      }
+    },
+    "validation.csv": {
+      "filename": "validation.csv",
+      "file_size_mb": 1.2,
+      "records": 196,
+      "columns_count": 15,
+      "columns": [
+        "Expert",
+        "Simple",
+        "Annotation",
+        "sim",
+        "sentence_sim",
+        "compression",
+        "expert_fk_grade",
+        "expert_ari",
+        "layman_fk_grade",
+        "layman_ari",
+        "umls_expert",
+        "umls_layman",
+        "expert_terms",
+        "layman_terms",
+        "idx"
+      ],
+      "missing_values": {
+        "Expert": 0,
+        "Simple": 0,
+        "Annotation": 0,
+        "sim": 0,
+        "sentence_sim": 0,
+        "compression": 0,
+        "expert_fk_grade": 0,
+        "expert_ari": 0,
+        "layman_fk_grade": 0,
+        "layman_ari": 0,
+        "umls_expert": 0,
+        "umls_layman": 0,
+        "expert_terms": 0,
+        "layman_terms": 0,
+        "idx": 0
+      },
+      "total_missing_values": 0,
+      "duplicate_records": 0,
+      "usable_samples": 196,
+      "sample_preview": [
+        {
+          "Expert": "Nonsurgical treatment fails in about 40 to 70 % of patients, necessitating surgical excision.",
+          "Simple": "In about 40 to 70 % of people, surgical removal may be necessary.",
+          "Annotation": "<rep>Nonsurgical treatment fails in about 40 to 70 % of patients, necessitating surgical excision<by>In about 40 to 70 % of people, surgical removal may be necessary</rep>.",
+          "sim": 0.493670886,
+          "sentence_sim": 0.678725362,
+          "compression": 0.698924731,
+          "expert_fk_grade": 13.1,
+          "expert_ari": 14.0,
+          "layman_fk_grade": 6.8,
+          "layman_ari": 5.4,
+          "umls_expert": "[[{'start': 75, 'end': 92, 'ngram': 'surgical excision', 'term': 'surgical excision', 'cui': 'C0728940', 'similarity': 1.0, 'semtypes': {'T061'}, 'preferred': 1, 'preferred_term': None}], [{'start': 12, 'end': 21, 'ngram': 'treatment', 'term': 'treatment', 'cui': 'C0087111', 'similarity': 1.0, 'semtypes': {'T061'}, 'preferred': 1, 'preferred_term': None}, {'start': 12, 'end': 21, 'ngram': 'treatment', 'term': 'treatment', 'cui': 'C3887704', 'similarity': 1.0, 'semtypes': {'T058'}, 'preferred': 1, 'preferred_term': None}, {'start': 12, 'end': 21, 'ngram': 'treatment', 'term': 'treatments', 'cui': 'C0087111', 'similarity': 0.875, 'semtypes': {'T061'}, 'preferred': 1, 'preferred_term': None}, {'start': 12, 'end': 21, 'ngram': 'treatment', 'term': 'cotreatment', 'cui': 'C0009429', 'similarity': 0.7777777777777778, 'semtypes': {'T061'}, 'preferred': 1, 'preferred_term': None}, {'start': 12, 'end': 21, 'ngram': 'treatment', 'term': 'retreatment', 'cui': 'C0376495', 'similarity': 0.7777777777777778, 'semtypes': {'T061'}, 'preferred': 1, 'preferred_term': None}, {'start': 12, 'end': 21, 'ngram': 'treatment', 'term': 'Treatment', 'cui': 'C1533734', 'similarity': 0.75, 'semtypes': {'T061'}, 'preferred': 1, 'preferred_term': None}, {'start': 12, 'end': 21, 'ngram': 'treatment', 'term': 'no treatment', 'cui': 'C0746919', 'similarity': 0.7, 'semtypes': {'T033'}, 'preferred': 1, 'preferred_term': None}, {'start': 12, 'end': 21, 'ngram': 'treatment', 'term': 'nontreatment', 'cui': 'C0679860', 'similarity': 0.7, 'semtypes': {'T058'}, 'preferred': 1, 'preferred_term': None}, {'start': 12, 'end': 21, 'ngram': 'treatment', 'term': 'Retreatment', 'cui': 'C0376495', 'similarity': 0.7777777777777778, 'semtypes': {'T061'}, 'preferred': 0, 'preferred_term': None}, {'start': 12, 'end': 21, 'ngram': 'treatment', 'term': 'Treatment', 'cui': 'C0087111', 'similarity': 0.75, 'semtypes': {'T061'}, 'preferred': 0, 'preferred_term': None}, {'start': 12, 'end': 21, 'ngram': 'treatment', 'term': 'Retreatments', 'cui': 'C0376495', 'similarity': 0.7, 'semtypes': {'T061'}, 'preferred': 0, 'preferred_term': None}, {'start': 12, 'end': 21, 'ngram': 'treatment', 'term': 'co-treatment', 'cui': 'C0814472', 'similarity': 0.7, 'semtypes': {'T058'}, 'preferred': 0, 'preferred_term': None}]]",
+          "umls_layman": "[[{'start': 31, 'end': 47, 'ngram': 'surgical removal', 'term': 'surgical removal', 'cui': 'C0015252', 'similarity': 1.0, 'semtypes': {'T061'}, 'preferred': 1, 'preferred_term': None}, {'start': 31, 'end': 47, 'ngram': 'surgical removal', 'term': 'surgical removal', 'cui': 'C1293139', 'similarity': 1.0, 'semtypes': {'T061'}, 'preferred': 1, 'preferred_term': None}, {'start': 31, 'end': 47, 'ngram': 'surgical removal', 'term': 'removal surgical', 'cui': 'C0728940', 'similarity': 0.75, 'semtypes': {'T061'}, 'preferred': 1, 'preferred_term': None}, {'start': 31, 'end': 47, 'ngram': 'surgical removal', 'term': 'surgical removal', 'cui': 'C0728940', 'similarity': 1.0, 'semtypes': {'T061'}, 'preferred': 0, 'preferred_term': None}]]",
+          "expert_terms": "['treatment', 'surgical excision']",
+          "layman_terms": "['surgical removal']",
+          "idx": 313
+        },
+        {
+          "Expert": "In about 10 to 20 % of patients, discrete pink, blanching lesions (rose spots) appear in crops on the chest and abdomen during the 2nd wk and resolve in 2 to 5 days.",
+          "Simple": "During the second week, a rash of flat, rose-colored spots develops on the chest and abdomen of about 10 to 20 % of people.",
+          "Annotation": "<rep>In about 10 to 20 % of patients, discrete pink, blanching lesions (rose spots) appear in crops on the chest and abdomen during the 2nd wk<by>During the second week, a rash of flat, rose-colored spots develops on the chest and abdomen of about 10 to 20 % of people</rep> <del>and resolve in 2 to 5 days</del>.",
+          "sim": 0.5,
+          "sentence_sim": 0.668076515,
+          "compression": 0.745454545,
+          "expert_fk_grade": 12.2,
+          "expert_ari": 14.2,
+          "layman_fk_grade": 9.9,
+          "layman_ari": 10.6,
+          "umls_expert": "[[{'start': 67, 'end': 77, 'ngram': 'rose spots', 'term': 'rose spots', 'cui': 'C0240915', 'similarity': 1.0, 'semtypes': {'T033'}, 'preferred': 1, 'preferred_term': None}], [{'start': 48, 'end': 57, 'ngram': 'blanching', 'term': 'blanching', 'cui': 'C0948786', 'similarity': 1.0, 'semtypes': {'T184'}, 'preferred': 1, 'preferred_term': None}], [{'start': 58, 'end': 65, 'ngram': 'lesions', 'term': 'lesions', 'cui': 'C0221198', 'similarity': 1.0, 'semtypes': {'T033'}, 'preferred': 1, 'preferred_term': None}], [{'start': 112, 'end': 119, 'ngram': 'abdomen', 'term': 'abdomen', 'cui': 'C0230168', 'similarity': 1.0, 'semtypes': {'T029'}, 'preferred': 1, 'preferred_term': None}, {'start': 112, 'end': 119, 'ngram': 'abdomen', 'term': 'abdomen', 'cui': 'C0000726', 'similarity': 1.0, 'semtypes': {'T029'}, 'preferred': 0, 'preferred_term': None}], [{'start': 89, 'end': 94, 'ngram': 'crops', 'term': 'crops', 'cui': 'C0010352', 'similarity': 1.0, 'semtypes': {'T023'}, 'preferred': 1, 'preferred_term': None}], [{'start': 102, 'end': 107, 'ngram': 'chest', 'term': 'chest', 'cui': 'C0817096', 'similarity': 1.0, 'semtypes': {'T029'}, 'preferred': 0, 'preferred_term': None}], [{'start': 142, 'end': 149, 'ngram': 'resolve', 'term': 'resolved', 'cui': 'C3714811', 'similarity': 0.8333333333333334, 'semtypes': {'T033'}, 'preferred': 1, 'preferred_term': None}], [{'start': 153, 'end': 164, 'ngram': '2 to 5 days', 'term': '3 to 5 days', 'cui': 'C3843196', 'similarity': 0.8, 'semtypes': {'T033'}, 'preferred': 1, 'preferred_term': None}]]",
+          "umls_layman": "[[{'start': 85, 'end': 92, 'ngram': 'abdomen', 'term': 'abdomen', 'cui': 'C0230168', 'similarity': 1.0, 'semtypes': {'T029'}, 'preferred': 1, 'preferred_term': None}, {'start': 85, 'end': 92, 'ngram': 'abdomen', 'term': 'abdomen', 'cui': 'C0000726', 'similarity': 1.0, 'semtypes': {'T029'}, 'preferred': 0, 'preferred_term': None}], [{'start': 53, 'end': 58, 'ngram': 'spots', 'term': 'spots', 'cui': 'C0015230', 'similarity': 1.0, 'semtypes': {'T184'}, 'preferred': 1, 'preferred_term': None}, {'start': 53, 'end': 58, 'ngram': 'spots', 'term': 'spots', 'cui': 'C0848332', 'similarity': 1.0, 'semtypes': {'T184'}, 'preferred': 1, 'preferred_term': None}], [{'start': 75, 'end': 80, 'ngram': 'chest', 'term': 'chest', 'cui': 'C0817096', 'similarity': 1.0, 'semtypes': {'T029'}, 'preferred': 0, 'preferred_term': None}], [{'start': 18, 'end': 22, 'ngram': 'week', 'term': 'week', 'cui': 'C1561540', 'similarity': 1.0, 'semtypes': {'T170'}, 'preferred': 1, 'preferred_term': None}], [{'start': 26, 'end': 30, 'ngram': 'rash', 'term': 'rash', 'cui': 'C0015230', 'similarity': 1.0, 'semtypes': {'T184'}, 'preferred': 0, 'preferred_term': None}]]",
+          "expert_terms": "['crops', 'rose spots', '3 to 5 days', 'lesions', 'chest', 'resolved', 'abdomen', 'blanching']",
+          "layman_terms": "['spots', 'chest', 'abdomen', 'rash', 'week']",
+          "idx": 215
+        }
+      ],
+      "text_statistics": {
+        "expert_avg_words": 25.7,
+        "expert_min_words": 1,
+        "expert_max_words": 168,
+        "simple_avg_words": 28.77,
+        "simple_min_words": 2,
+        "simple_max_words": 113
+      },
+      "readability_statistics": {
+        "avg_expert_fk_grade": 13.03,
+        "avg_layman_fk_grade": 11.58,
+        "avg_sentence_similarity": 0.762
+      }
+    }
+  },
+  "summary": {
+    "med_easi": {
+      "train_samples": 1397,
+      "val_samples": 196,
+      "test_samples": 300,
+      "total_pairs": 1893,
+      "purpose": "Supervised fine-tuning, validation, and benchmark evaluation for medical text simplification."
+    },
+    "readme": {
+      "exp_good_records": 113435,
+      "syn_good_records": 96465,
+      "purpose": "Context-aware medical terminology extraction, lay definition retrieval, and RAG knowledge base."
+    }
+  }
+}
